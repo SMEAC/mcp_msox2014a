@@ -4,6 +4,8 @@ version = "0.1.0"
 description = "MCP server for the Agilent/Keysight MSO-X 2014A mixed-signal oscilloscope (with built-in simulator)"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 keywords = ["mcp", "oscilloscope", "keysight", "agilent", "infiniivision", "scpi", "visa", "test-equipment"]
 dependencies = [
     "fastmcp>=4.2.1",

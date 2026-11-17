@@ -204,3 +204,7 @@ uv run pytest
   (it warns when there are too few).
 - Measurements shown on the scope display (`:MEASure:<item> <source>`, with markers) aren't
   wrapped yet; use `scope_scpi`. `:MEASure:STATistics` doesn't exist on the 2000 X-Series.
+
+## License
+
+MIT - see [LICENSE](LICENSE).
