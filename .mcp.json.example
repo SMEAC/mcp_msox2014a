@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "msox2014a": {
+      "command": "uv",
+      "args": ["run", "--directory", "C:\\dev\\mcp_msox2014a", "msox2014a-mcp"],
+      "env": {
+        "MSOX_RESOURCE": "USB0::0x0957::0x1798::MY12345678::0::INSTR"
+      }
+    },
+    "msox2014a-sim": {
+      "command": "uv",
+      "args": ["run", "--directory", "C:\\dev\\mcp_msox2014a", "msox2014a-mcp", "--simulate"]
+    }
+  }
+}

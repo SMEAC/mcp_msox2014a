@@ -1,0 +1,34 @@
+[project]
+name = "msox2014a-mcp"
+version = "0.1.0"
+description = "MCP server for the Agilent/Keysight MSO-X 2014A mixed-signal oscilloscope (with built-in simulator)"
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["mcp", "oscilloscope", "keysight", "agilent", "infiniivision", "scpi", "visa", "test-equipment"]
+dependencies = [
+    "fastmcp>=4.2.1",
+    "numpy>=2.4.6",
+    "pyusb>=1.3.1",
+    "pyvisa>=1.16.2",
+    "pyvisa-py>=0.8.1",
+]
+
+[project.scripts]
+msox2014a-mcp = "msox2014a_mcp.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+# The Microsoft Store Python runs sandboxed and cannot load vendor VISA DLLs
+# (VI_ERROR_LIBRARY_NFOUND). Always use a uv-managed standalone interpreter.
+python-preference = "only-managed"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
