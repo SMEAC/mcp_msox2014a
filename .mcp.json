@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "msox2024a": {
+      "command": "uv",
+      "args": ["run", "--directory", "c:/dev/MCP_MSO2204", "python", "-m", "msox2024a_mcp.server"],
+      "env": { "MSOX_RESOURCE": "" }
+    },
+    "msox2024a-sim": {
+      "command": "uv",
+      "args": ["run", "--directory", "c:/dev/MCP_MSO2204", "python", "-m", "msox2024a_mcp.server"],
+      "env": { "MSOX_RESOURCE": "SIM" }
+    }
+  }
+}
